@@ -22,3 +22,7 @@
 * 关系：抽象类可以实现多个接口,接口不能够继承抽象类
 * 权限：抽象类可以使用全部权限,接口只能使用public权限
 * 限制：抽象类有单继承局限,接口没有单继承局限
+# 6.String、StringBuffer、StringBuilder的区别？
+* String的内容一旦声明则不可改变，而StringBuffer、StringBuilder声明的内容可以改变
+* StringBuffer类中提供的方法都是同步方法，是线程安全的。而StringBuilder类中提供的方法都是异步方法，是线程不安全的
+
