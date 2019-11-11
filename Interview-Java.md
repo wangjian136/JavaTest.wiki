@@ -22,19 +22,19 @@
 * 关系：抽象类可以实现多个接口,接口不能够继承抽象类
 * 权限：抽象类可以使用全部权限,接口只能使用public权限
 * 限制：抽象类有单继承局限,接口没有单继承局限
-# 6.String、StringBuffer、StringBuilder的区别？
+# 7.String、StringBuffer、StringBuilder的区别？
 * String的内容一旦声明则不可改变，而StringBuffer、StringBuilder声明的内容可以改变
 * StringBuffer类中提供的方法都是同步方法，是线程安全的。而StringBuilder类中提供的方法都是异步方法，是线程不安全的
-# 7.throw和throws的区别？
+# 8.throw和throws的区别？
 * throw指的是在方法之中人为的抛出一个异常类对象
 * throws指的是在方法的声明上使用，表示此方法在调用时必须处理异常
-# 8.final, finally, finalize的区别？
+# 9.final, finally, finalize的区别？
 * final修饰类,表示该类不能被继承;修饰方法,表示该方法不能被重写;修饰基本类型变量,表示该变量只能被赋值一次;修饰引用 表示该引用只有一次指向对象的机会
 * finally是用于异常处理，无论是否有异常抛出，都会执行
 * finalize是Object的方法，所有类都继承了该方法。 当一个对象满足垃圾回收的条件，并且被回收的时候，其finalize()方法就会被调用
-# 9.RuntimeException和Exception的区别？列举出常见的RuntimeException
+# 10.RuntimeException和Exception的区别？列举出常见的RuntimeException
 * RuntimeException是Exception的子类；使用Exception定义的异常必须要进行处理，而RuntimeException定义的异常可以选择性处理
 * 常见的RuntimeException有：NullPointerException 空指针异常；ArithmeticException 算术异常，比如除数为零；ClassCastException 类型转换异常；IndexOutOfBoundsException 索引越界异常；IllegalArgumentException 非法参数异常
-# 10.enum和Enum的区别？
+# 11.enum和Enum的区别？
 * enum是一个关键字,Enum是一个抽象类
 * 使用了enum定义的枚举就相当于一个类继承了Enum这个抽象类
