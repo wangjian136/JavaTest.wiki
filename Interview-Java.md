@@ -32,6 +32,9 @@
 * final修饰类,表示该类不能被继承;修饰方法,表示该方法不能被重写;修饰基本类型变量,表示该变量只能被赋值一次;修饰引用 表示该引用只有一次指向对象的机会
 * finally是用于异常处理，无论是否有异常抛出，都会执行
 * finalize是Object的方法，所有类都继承了该方法。 当一个对象满足垃圾回收的条件，并且被回收的时候，其finalize()方法就会被调用
-# 9.enum和Enum的区别？
+# 9.RunTimeException和Exception的区别？列举出常见的RunTimeException
+* RunTimeException是Exception的子类；使用Exception定义的异常必须要进行处理，而RunTimeException定义的异常可以选择性处理
+* 常见的RunTimeException有：NullPointerException 空指针异常；ArithmeticException 算术异常，比如除数为零；ClassCastException 类型转换异常；IndexOutOfBoundsException 索引越界异常；IllegalArgumentException 非法参数异常
+# 10.enum和Enum的区别？
 * enum是一个关键字,Enum是一个抽象类
 * 使用了enum定义的枚举就相当于一个类继承了Enum这个抽象类
