@@ -25,4 +25,6 @@
 # 6.String、StringBuffer、StringBuilder的区别？
 * String的内容一旦声明则不可改变，而StringBuffer、StringBuilder声明的内容可以改变
 * StringBuffer类中提供的方法都是同步方法，是线程安全的。而StringBuilder类中提供的方法都是异步方法，是线程不安全的
-
+# 7.throw和throws的区别？
+* throw指的是在方法之中人为的抛出一个异常类对象
+* throws指的是在方法的声明上使用，表示此方法在调用时必须处理异常
