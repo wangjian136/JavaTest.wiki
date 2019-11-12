@@ -38,3 +38,6 @@
 # 11.enum和Enum的区别？
 * enum是一个关键字,Enum是一个抽象类
 * 使用了enum定义的枚举就相当于一个类继承了Enum这个抽象类
+# 12.说出ArrayList,Vector,LinkedList的区别？
+* ArrayList和Vector都继承了抽象类AbstractList，但是Vector是线程安全的，而ArrayList是非线程安全的
+* ArrayList是数组结构，所以定位很快，但是插入和删除很慢；LinkedList 是双向链表结构，所以插入和删除很快，但是定位很慢
