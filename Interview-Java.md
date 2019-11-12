@@ -41,3 +41,9 @@
 # 12.说出ArrayList,Vector,LinkedList的区别？
 * ArrayList和Vector都继承了抽象类AbstractList，但是Vector是线程安全的，而ArrayList是非线程安全的
 * ArrayList是数组结构，所以定位很快，但是插入和删除很慢；LinkedList 是双向链表结构，所以插入和删除很快，但是定位很慢
+# 13.说出HashSet和TreeSet的区别？
+* HashSet是哈希表实现的,HashSet中的数据是无序的，可以放入null值
+* TreeSet是二差树实现的,Treeset中的数据是自动排好序的，不允许放入null值
+# 14.说出List和Set的区别？
+* List是有顺序的，并且可以重复
+* Set是无序的，不可以重复
