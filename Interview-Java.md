@@ -47,3 +47,6 @@
 # 14.说出List和Set的区别？
 * List是有顺序的，并且可以重复
 * Set是无序的，不可以重复
+# 15.说说HashMap、TreeMap和HashTable的区别？
+* TreeMap数据是有序的，HashMap和HashTable数据是无序的。
+* Hashtable的方法是同步的，HashMap的方法不是同步的。
