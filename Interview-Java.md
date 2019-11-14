@@ -50,3 +50,6 @@
 # 15.说说HashMap、TreeMap和Hashtable的区别？
 * TreeMap数据是有序的，HashMap和Hashtable数据是无序的。
 * Hashtable的方法是同步的，HashMap的方法不是同步的。
+# 16.Java中的IO流都有哪些？
+Java中所有的流都是基于字节流，所以有输入输出流InputStream和OutputStream；基于字节流又有字符输入输出流，即Reader和Writer。
+进一步还有缓冲流（BufferedReader、PrintWriter）、转换流（InputStreamReader、OutputStreamWriter）、对象流、数据流等等
