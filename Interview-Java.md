@@ -57,3 +57,6 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 * 继承Thread类，重写run方法，调用start方法启动线程
 * 实现Runnable接口，重写run方法，调用Thread类的start方法启动线程
 * 实现Callable接口，重写call方法，该方法带有返回值，调用Thread类的start方法启动线程
+# 18.Java中多线程sleep和wait方法有什么区别？
+* sleep是Thread类的方法,wait是Object类中定义的方法
+* sleep指的是当前线程暂停,wait指的占用当前对象的线程临时释放对当前对象的占用，以使得其他线程有机会占用当前对象。 所以调用wait方法一定是在synchronized 中进行
