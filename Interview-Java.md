@@ -53,3 +53,7 @@
 # 16.Java中的IO流都有哪些？
 Java中所有的流都是基于字节流，所以有输入输出流InputStream和OutputStream；基于字节流又有字符输入输出流，即Reader和Writer。
 进一步还有缓冲流（BufferedReader、BufferedWriter）、转换流（InputStreamReader、OutputStreamWriter）、对象流、数据流等等
+# 17.Java中多线程的实现方式有哪些？
+* 继承Thread类，重写run方法，调用start方法启动线程
+* 实现Runnable接口，重写run方法，调用Thread类的start方法启动线程
+* 实现Callable接口，重写call方法，该方法带有返回值，调用Thread类的start方法启动线程
