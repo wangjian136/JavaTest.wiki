@@ -67,3 +67,6 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 * Comparable和Comparator都是对象的比较器
 * Comparable用于在一个类定义时实现的接口，使用compareTo方法定义对象比较规则
 * Comparator专门用于定义指定类的比较规则，相对灵活，使用compare方法定义对象比较规则
+# 21.java中的notify和notifyAll有什么区别？
+* notify和notifyAll都是Object对象用于通知处在等待该对象的线程的方法
+* notify只随机唤醒一个wait线程，notifyAll唤醒所有wait线程
