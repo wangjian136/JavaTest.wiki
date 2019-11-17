@@ -64,6 +64,6 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 * JRE是Java Runtime Environment的缩写，顾名思义是java运行时环境，包含了java虚拟机，java基础类库。是使用java语言编写的程序运行所需要的软件环境，是提供给想运行java程序的用户使用的
 * JDK是Java Development Kit的缩写，顾名思义是java开发工具包，是程序员使用java语言编写java程序所需的开发工具包，是提供给程序员使用的。JDK包含了JRE。
 # 20.请解释Comparable和Comparator的区别？
-* Comparable和Comparator都是用于对象数组的比较器
+* Comparable和Comparator都是对象的比较器
 * Comparable用于在一个类定义时实现的接口，使用compareTo方法定义对象比较规则
 * Comparator专门用于定义指定类的比较规则，相对灵活，使用compare方法定义对象比较规则
