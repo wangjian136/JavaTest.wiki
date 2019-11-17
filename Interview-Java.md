@@ -59,7 +59,7 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 * 实现Callable接口，重写call方法，该方法带有返回值，调用Thread类的start方法启动线程
 # 18.Java中sleep和wait方法有什么区别？
 * sleep是Thread类的方法,wait是Object类中定义的方法,它们都可以造成线程阻塞
-* sleep是让线程指定休眠时间，然后继续工作,wait则是等待，直到有notify方法唤醒他才会重新工作
+* sleep是睡眠当前线程，线程会占用当前对象,wait则是等待，临时释放对当前对象的占用，使得其他线程有机会占用该对象
 # 19.JDK 和 JRE 有什么区别？
 * JRE是Java Runtime Environment的缩写，顾名思义是java运行时环境，包含了java虚拟机，java基础类库。是使用java语言编写的程序运行所需要的软件环境，是提供给想运行java程序的用户使用的
 * JDK是Java Development Kit的缩写，顾名思义是java开发工具包，是程序员使用java语言编写java程序所需的开发工具包，是提供给程序员使用的。JDK包含了JRE。
