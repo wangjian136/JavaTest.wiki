@@ -74,5 +74,5 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 * Iterator是Java中的迭代器，可以用来遍历集合
 * 推荐使用Iterator进行集合遍历，能够将遍历序列的操作和序列底层相分离,foreach底层就是根据Iterator实现的简化操作
 # 23.Iterator和ListIterator有什么区别？
-* Iterator和ListIterator都是用来遍历集合的迭代器
+* ListIterator是Iterator的子接口，ListIterator只能应用于list遍历
 * Iterator只能够从前向后进行遍历，而ListIterator不仅能够从前向后进行遍历，而且还可以从后向前遍历
