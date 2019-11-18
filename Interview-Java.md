@@ -70,7 +70,7 @@ Java中所有的流都是基于字节流，所以有输入输出流InputStream�
 # 21.java中的notify和notifyAll有什么区别？
 * notify和notifyAll都是Object对象用于通知处在等待该对象的线程的方法
 * notify只随机唤醒一个wait线程，notifyAll唤醒所有wait线程
-# 22.Iterator怎么使用？有什么特点？
+# 22.Iterator是什么？有什么特点？
 * Iterator是Java中的迭代器，可以用来遍历集合
 * 推荐使用Iterator进行集合遍历，能够将遍历序列的操作和序列底层相分离,foreach底层就是根据Iterator实现的简化操作
 # 23.Iterator和ListIterator有什么区别？
